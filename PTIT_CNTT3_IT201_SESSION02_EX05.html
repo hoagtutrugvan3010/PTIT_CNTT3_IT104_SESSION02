@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let phoneBooks = {
+            name: "Nguyễn Văn A",
+            phoneNumber: "0123456789",
+            email: "nguyenvana@gmail.com"
+        };
+        function addContact(name, phoneNumber, email) {
+            phoneBooks.name = name;
+            phoneBooks.phoneNumber = phoneNumber;
+            phoneBooks.email = email;
+        }
+        function displayContact() {
+            for (let key in phoneBooks) {
+                console.log(`${key}: ${phoneBooks[key]}`);
+            }
+            // console.log(`Tên: ${phoneBooks.name}`);
+            // console.log(`Số điện thoại: ${phoneBooks.phoneNumber}`);
+            // console.log(`Email: ${phoneBooks.email}`);
+        }
+        addContact("Nguyễn Văn B", "0987654321", "asdfa@gmail.com");
+        displayContact();
+    </script>
+</body>
+</html>

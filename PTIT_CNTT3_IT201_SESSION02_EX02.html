@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        function greetingWithWeather(name, weather) {
+            if(weather === "sunny") {
+                console.log(`Chào ${name}, hôm nay trời nắng tuyệt vời!`);
+            } else if (weather === "rainy") {
+                console.log(`Chào ${name}, hôm nay trời mưa!, hãy mang theo ô!`);
+            } else if (weather != "sunny" && weather != "rainy") {
+                console.log(`Chào ${name}, thời tiết hôm nay ko xác định!`);
+            }  
+        }
+        console.log(greetingWithWeather("Nguyễn Văn A", "sunny"));
+        console.log(greetingWithWeather("Nguyễn Văn B", "rainy"));
+        console.log(greetingWithWeather("Nguyễn Văn C", "cloudy"));
+    </script>
+</body>
+</html>

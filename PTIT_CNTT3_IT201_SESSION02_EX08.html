@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let information = {
+            name: "Nguyen Van A",
+            age: 20,
+            location: {
+                city: "Hanoi",
+                country: "Vietnam"
+            },
+            contact: {
+                email: "nguyenvanA@gmai.com",
+                phone: "0123456789"
+            },
+            job: {
+                title: "developer",
+                company: "PTIT",
+            }
+        };
+        function displayUserInfo(information){
+            console.log(`${information.name} is ${information.age} years old, lives in ${information.location.city}, ${information.location.country},
+            works as ${information.job.title} at ${information.job.company},and you can contacted via ${information.contact.email} or phone: ${information.contact.phone}.`);
+        }
+    </script>
+</body>
+</html>
